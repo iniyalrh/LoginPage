@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:elevation="4dp"
+    app:cardElevation="20dp"
+    android:layout_margin="5dp"
+    app:cardCornerRadius="15dp"
+    tools:ignore="ExtraText">
+
+    <LinearLayout
+
+        android:id="@+id/main"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        tools:context=".Activity.MainActivity"
+        android:orientation="vertical" >
+
+<TextView
+    android:id="@+id/tv_gender"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_weight="1"
+    android:padding="10dp"
+    android:textColor="@color/black"
+    tools:text="Gender : " />
+
+    <TextView
+        android:id="@+id/tv_email"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="10dp"
+        android:textColor="@color/black"
+        tools:text="Email : " />
+
+    <TextView
+        android:id="@+id/tv_city"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:padding="10dp"
+        android:textColor="@color/black"
+        tools:text="City : " />
+
+    </LinearLayout >
+
+    <!--<com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSave"
+        android:layout_width="195dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_gravity="center"
+        android:textSize="20dp"
+        android:backgroundTint="#91C8E4"
+        android:text="Save" />-->
+</androidx.cardview.widget.CardView>
+
+
+
+
+
